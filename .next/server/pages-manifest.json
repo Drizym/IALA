@@ -1,0 +1,11 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/": "pages/index.js",
+  "/explore": "pages/explore.js",
+  "/classement": "pages/classement.js",
+  "/new": "pages/new.js",
+  "/idea/[id]": "pages/idea/[id].js",
+  "/about": "pages/about.js"
+}
